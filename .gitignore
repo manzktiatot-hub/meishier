@@ -1,0 +1,32 @@
+# Local signing material and configuration
+.sign/
+*.keystore
+*.jks
+*.p12
+*.key
+*.pem
+.env
+.env.*
+local.properties
+local.android.sh
+
+# Generated files, installed builds and local device tests
+.build/
+.test/
+outputs/
+logs/
+*.apk
+*.idsig
+*.aab
+*.class
+*.log
+*.mp4
+*.mov
+__pycache__/
+*.pyc
+
+# Local tooling
+.DS_Store
+.idea/
+.vscode/
+*.iml
